@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+}
+
+header {
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    color: white;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    opacity: 0.9;
+}
+
+section {
+    padding: 40px 30px;
+}
+
+section h2 {
+    font-size: 2em;
+    color: #667eea;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.intro-section {
+    background: #f8f9ff;
+}
+
+.explanation {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    line-height: 1.8;
+}
+
+.explanation p {
+    margin-bottom: 15px;
+    font-size: 1.1em;
+}
+
+.explanation ul {
+    list-style-position: inside;
+    margin-left: 20px;
+}
+
+.explanation li {
+    margin: 10px 0;
+    font-size: 1.05em;
+}
+
+.vocabulary-section {
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+}
+
+.instruction {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    color: #555;
+}
+
+.vocab-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.vocab-card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.vocab-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.vocab-card:active {
+    transform: scale(0.95);
+}
+
+.vocab-card .icon {
+    font-size: 4em;
+    margin-bottom: 15px;
+}
+
+.vocab-card .word {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #667eea;
+    margin-bottom: 10px;
+}
+
+.vocab-card .description {
+    font-size: 0.95em;
+    color: #666;
+    line-height: 1.5;
+}
+
+.video-section {
+    background: #fff5f8;
+}
+
+.video-container {
+    max-width: 800px;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.video-container iframe {
+    width: 100%;
+    height: 450px;
+}
+
+.quiz-section {
+    background: #f0f8ff;
+}
+
+.quiz-container h3 {
+    font-size: 1.5em;
+    color: #f5576c;
+    margin: 30px 0 20px 0;
+}
+
+.question {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.question-text {
+    font-size: 1.15em;
+    margin-bottom: 15px;
+    color: #333;
+    line-height: 1.6;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.option {
+    padding: 15px 20px;
+    border: 2px solid #ddd;
+    background: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    text-align: left;
+    transition: all 0.3s ease;
+}
+
+.option:hover {
+    border-color: #667eea;
+    background: #f8f9ff;
+}
+
+.option.correct {
+    background: #d4edda;
+    border-color: #28a745;
+    color: #155724;
+}
+
+.option.wrong {
+    background: #f8d7da;
+    border-color: #dc3545;
+    color: #721c24;
+}
+
+.option:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+.fill-blank {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.fill-input {
+    padding: 12px 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    width: 100%;
+    max-width: 300px;
+}
+
+.fill-input:focus {
+    outline: none;
+    border-color: #667eea;
+}
+
+.fill-input.correct {
+    border-color: #28a745;
+    background: #d4edda;
+}
+
+.fill-input.wrong {
+    border-color: #dc3545;
+    background: #f8d7da;
+}
+
+.check-btn {
+    padding: 12px 30px;
+    background: #667eea;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    max-width: 150px;
+}
+
+.check-btn:hover {
+    background: #5568d3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.check-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+.explanation {
+    margin-top: 15px;
+    padding: 15px;
+    background: #e7f3ff;
+    border-left: 4px solid #667eea;
+    border-radius: 5px;
+}
+
+.explanation p {
+    margin: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+.hidden {
+    display: none;
+}
+
+.score-section {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 15px;
+    margin-top: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.score-section h3 {
+    font-size: 2em;
+    color: #667eea;
+    margin-bottom: 20px;
+}
+
+.score-text {
+    font-size: 1.5em;
+    margin-bottom: 25px;
+}
+
+#score {
+    font-weight: bold;
+    color: #f5576c;
+    font-size: 1.3em;
+}
+
+.retry-btn {
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.retry-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    section {
+        padding: 25px 20px;
+    }
+
+    .vocab-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 15px;
+    }
+
+    .video-container iframe {
+        height: 250px;
+    }
+
+    .option {
+        padding: 12px 15px;
+        font-size: 0.95em;
+    }
+}
